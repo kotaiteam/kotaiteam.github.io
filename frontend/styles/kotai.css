@@ -2795,3 +2795,9 @@ a:hover {
   margin-top: 0.5rem;
   border-top: 1px solid var(--kotai-border);
 }
+
+/* === LEGAL PAGES (Privacy Policy, Terms of Service) === */
+body[data-page="privacy"] .section .content,
+body[data-page="terms"] .section .content {
+  max-width: 48rem;
+}
