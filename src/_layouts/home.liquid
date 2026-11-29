@@ -17,6 +17,8 @@ page_id: home
   {% render "cta_section", title: "Ready to Build Something Great?", body: "Let's discuss how we can transform your business with technology and leadership.", button_text: "Start Your Project →", button_href: "/contact/", extra_class: "cta-digital" %}
 </div>
 
+{% comment %} TODO: Uncomment to bring back Fractional page/sections {% endcomment %}
+{% comment %}
 <!-- ===== HOME FRACTIONAL ===== -->
 <div id="page-home-fractional" class="page">
   {% render "hero_fractional", metadata: site.metadata %}
@@ -28,5 +30,6 @@ page_id: home
   {% render "engagement_models" %}
   {% render "cta_section", title: "Ready for Executive Leadership?", body: "Let's discuss how a fractional executive can accelerate your growth trajectory.", button_text: "Book Consultation →", button_href: "/contact/", extra_class: "cta-fractional", icon: "crown" %}
 </div>
+{% endcomment %}
 
 {{ content }}
