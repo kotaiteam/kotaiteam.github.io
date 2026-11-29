@@ -6,7 +6,7 @@ page_id: home
 <!-- ===== HOME DIGITAL ===== -->
 <div id="page-home-digital" class="page active">
   {% render "hero_digital", metadata: site.metadata %}
-  {% render "stats_bar_digital" %}
+  {% comment %}{% render "stats_bar_digital" %}{% endcomment %}
   {% render "partners" %}
   {% render "featured_client_work", client_work: site.data.client_work %}
   {% render "split_section", badge: "Architecture Excellence", heading: "Web & Mobile Development", body: "We design and build high-quality web and mobile products that are fast, scalable, and built to last. From consumer apps to enterprise SaaS platforms, we engineer solutions that users love and businesses rely on.", checklist: "Custom web applications and SaaS platforms|Responsive iOS and Android mobile apps|API design, architecture, and integrations", image_url: "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&q=80", image_alt: "Team collaborating on web and mobile development", dot_color: "slate", bg_class: "bg-fafafa" %}
