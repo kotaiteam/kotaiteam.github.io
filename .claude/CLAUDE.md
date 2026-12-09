@@ -12,6 +12,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
   - Testing specs is in file `TESTING-SPEC-<feature>.md` file
 - Before any implementation, always create a `features/CODING-SPEC-<feature>.md` file for coding specs and a `features/TESTING-SPEC-<feature>.md` file for testing specs for any new features.
 
+## Working Conventions
+
+- Brand voice is locked: no em dashes.
+- Git workflow for spec-driven work is defined in [`.claude/git_workflow.md`](./.claude/git_workflow.md): one branch per phase (`phase-<N>`) and per milestone (`ms/<slug>-m<N>.<M>`), atomic commits, a milestone summary for the user to verify acceptance criteria against, and an explicit ask before moving to the next milestone or phase. **Every merge into `main` goes through a pull request; no direct pushes to `main`, for any branch or any size of change.** Follow it whenever implementing from a feature under `.features/`, and follow the PR rule always.
+
 ## Project Overview
 
 This is the **KotaiTeam** website (https://kotai.team), a static site built with [Bridgetown](https://www.bridgetownrb.com/) (Ruby SSG) using Liquid templating, esbuild for asset bundling, and PostCSS for CSS processing. It is deployed via GitHub Pages.
